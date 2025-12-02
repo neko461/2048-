@@ -2,15 +2,19 @@ function Listener({ move: moveFn, start: startFn }) {
   window.addEventListener('keyup', function(e) {
     switch (e.code) {
       case 'ArrowUp':
+      case 'KeyW':
         moveFn({ row: -1, column: 0 });
         break;
       case 'ArrowLeft':
+      case 'KeyA':
         moveFn({ row: 0, column: -1 });
         break;
       case 'ArrowRight':
+      case 'KeyD':
         moveFn({ row: 0, column: 1 });
         break;
       case 'ArrowDown':
+      case 'KeyS':
         moveFn({ row: 1, column: 0 });
         break;
     }

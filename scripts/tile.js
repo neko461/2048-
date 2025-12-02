@@ -26,3 +26,15 @@ Tile.prototype.serialize = function() {
     value: this.value
   };
 };
+
+//tile.js
+Tile.prototype.serialize = function() {
+  return {
+    position: {
+      row: this.row,
+      column: this.column
+    },
+    value: this.value
+  };
+};
+

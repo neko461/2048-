@@ -2,6 +2,7 @@
 function Render() {
   this.tileContainer = document.querySelector('.tile-container');
   this.scoreContainer = document.querySelector('.now .value');
+  this.scoreHistory = document.querySelector('.best .value');
   this.statusContainer = document.querySelector('.status');
 }
 
@@ -19,6 +20,7 @@ Render.prototype.render = function(grid, { score, status }) {
     }
   }
 };
+
 
 Render.prototype.renderScore = function(score) {
   this.scoreContainer.innerHTML = score;
